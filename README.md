@@ -1,5 +1,7 @@
 # 🍔🍜 Creative Service Builder (Portfolio Prototype)
 
+🔗 **[Live Demo: Burger & Ramen Builder](https://pewpewburger.netlify.app/)**
+
 An interactive, playful web prototype designed for a freelance designer's portfolio. Instead of a traditional static pricing table or list of offerings, potential clients "build" their custom project package like a **Burger** or **Ramen Bowl**—where each ingredient represents a specific design service or deliverable.
 
 Built as a lightweight, zero-dependency single-file prototype using vanilla HTML, CSS, and JavaScript.
